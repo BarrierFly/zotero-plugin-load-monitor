@@ -1,0 +1,96 @@
+<linkset>
+  <html:link rel="localization" href="__addonRef__-preferences.ftl" />
+</linkset>
+<groupbox
+  onload="Zotero.__addonInstance__.hooks.onPrefsEvent('load', { window })"
+>
+  <label><html:h2 data-l10n-id="prefs-heading"></html:h2></label>
+  <description data-l10n-id="prefs-description"></description>
+
+  <checkbox
+    id="zotero-prefpane-__addonRef__-enabled"
+    preference="enabled"
+    data-l10n-id="prefs-enabled"
+  />
+  <checkbox
+    id="zotero-prefpane-__addonRef__-auto-capture"
+    preference="autoCapture"
+    data-l10n-id="prefs-auto-capture"
+  />
+  <checkbox
+    id="zotero-prefpane-__addonRef__-show-window"
+    preference="showStartupWindow"
+    data-l10n-id="prefs-show-window"
+  />
+  <checkbox
+    id="zotero-prefpane-__addonRef__-include-monitor"
+    preference="includeMonitor"
+    data-l10n-id="prefs-include-monitor"
+  />
+  <checkbox
+    id="zotero-prefpane-__addonRef__-include-context"
+    preference="includeContextSteps"
+    data-l10n-id="prefs-include-context"
+  />
+
+  <hbox align="center">
+    <label data-l10n-id="prefs-slow-threshold"></label>
+    <html:input
+      id="__addonRef__-slow-threshold"
+      type="number"
+      min="0"
+      step="50"
+      style="width: 100px"
+    />
+    <label data-l10n-id="prefs-milliseconds"></label>
+  </hbox>
+
+  <hbox align="center">
+    <label data-l10n-id="prefs-keep-reports"></label>
+    <html:input
+      id="__addonRef__-keep-reports"
+      type="number"
+      min="1"
+      max="50"
+      step="1"
+      style="width: 70px"
+    />
+  </hbox>
+
+  <hbox align="center">
+    <label data-l10n-id="prefs-max-steps"></label>
+    <html:input
+      id="__addonRef__-max-steps"
+      type="number"
+      min="10"
+      max="2000"
+      step="10"
+      style="width: 90px"
+    />
+  </hbox>
+
+  <hbox align="center">
+    <html:button id="__addonRef__-arm" data-l10n-id="prefs-arm"></html:button>
+    <html:button
+      id="__addonRef__-disarm"
+      data-l10n-id="prefs-disarm"
+    ></html:button>
+    <html:button
+      id="__addonRef__-open-report"
+      data-l10n-id="prefs-open-report"
+    ></html:button>
+    <html:button
+      id="__addonRef__-open-folder"
+      data-l10n-id="prefs-open-folder"
+    ></html:button>
+  </hbox>
+
+  <description id="__addonRef__-status"></description>
+  <description id="__addonRef__-last-capture"></description>
+  <description id="__addonRef__-debug-level"></description>
+  <description id="__addonRef__-reports-dir" class="plm-path"></description>
+  <description data-l10n-id="prefs-help"></description>
+  <html:style>
+    .plm-path { font-family: monospace; font-size: 11px; opacity: 0.75; }
+  </html:style>
+</groupbox>
