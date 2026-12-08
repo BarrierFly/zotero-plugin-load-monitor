@@ -12,13 +12,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/opencode/zotero-plugin-load-monitor.git"
+    "url": "git+https://github.com/BarrierFly/zotero-plugin-load-monitor.git"
   },
   "author": "OpenCode",
   "bugs": {
-    "url": "https://github.com/opencode/zotero-plugin-load-monitor/issues"
+    "url": "https://github.com/BarrierFly/zotero-plugin-load-monitor/issues"
   },
-  "homepage": "https://github.com/opencode/zotero-plugin-load-monitor#readme",
+  "homepage": "https://github.com/BarrierFly/zotero-plugin-load-monitor#readme",
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "start": "zotero-plugin serve",
